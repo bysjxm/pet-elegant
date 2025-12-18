@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetElegant - 高端宠物生活品牌</title>
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 头部导航 -->
+  <header id="header">
+    <div class="header-container">
+      <div class="logo">
+        <img src="images/logo.png" alt="PetElegant Logo">
+        <div class="logo-text">PetElegant</div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">首页</a></li>
+          <li><a href="breed.html">宠物品种</a></li>
+          <li><a href="care.html">宠物养护</a></li>
+          <li><a href="self-intro.html">自我介绍</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 主内容区 -->
+  <main>
+    <!-- 轮播横幅 -->
+    <section class="banner" id="banner">
+      <!-- 轮播图片容器 -->
+      <div class="banner-slides">
+        <div class="banner-slide active">
+          <img src="images/banner1.jpg" alt="高端宠物生活">
+          <div class="banner-text">
+            <h2>精致养宠 · 优雅生活</h2>
+            <p>为每一位毛孩子打造专属的高端生活体验，让陪伴更有温度</p>
+          </div>
+        </div>
+        <div class="banner-slide">
+          <img src="images/banner2.jpg" alt="宠物陪伴">
+          <div class="banner-text">
+            <h2>用心陪伴 · 温暖治愈</h2>
+            <p>每一个宠物都是家庭的一份子，值得最好的呵护与关爱</p>
+          </div>
+        </div>
+        <div class="banner-slide">
+          <img src="images/banner3.jpg" alt="宠物养护">
+          <div class="banner-text">
+            <h2>科学养护 · 健康成长</h2>
+            <p>专业的养护知识，让你的毛孩子健康快乐成长</p>
+          </div>
+        </div>
+        <div class="banner-slide">
+          <img src="images/banner4.jpg" alt="宠物社交">
+          <div class="banner-text">
+            <h2>萌宠社交 · 快乐加倍</h2>
+            <p>丰富的宠物社交活动，让毛孩子不再孤单</p>
+          </div>
+        </div>
+        <div class="banner-slide">
+          <img src="images/banner5.jpg" alt="宠物用品">
+          <div class="banner-text">
+            <h2>高端用品 · 品质之选</h2>
+            <p>精选全球优质宠物用品，提升养宠生活品质</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 左右切换箭头 -->
+      <button class="banner-arrow banner-arrow-left" id="prevSlide">‹</button>
+      <button class="banner-arrow banner-arrow-right" id="nextSlide">›</button>
+
+      <!-- 轮播指示器（小圆点） -->
+      <div class="banner-indicators">
+        <button class="indicator active" data-index="0"></button>
+        <button class="indicator" data-index="1"></button>
+        <button class="indicator" data-index="2"></button>
+        <button class="indicator" data-index="3"></button>
+        <button class="indicator" data-index="4"></button>
+      </div>
+    </section>
+
+    <!-- 核心服务 -->
+    <section>
+      <h2 class="section-title">核心服务</h2>
+      <div class="card-container">
+        <div class="card">
+          <img src="images/pet1.jpg" alt="品种介绍" class="card-img">
+          <div class="card-content">
+            <h3 class="card-title">品种科普</h3>
+            <p class="card-desc">全面的宠物品种介绍，包括性格特点、饲养要点、适配人群等，帮你找到最适合的毛孩子。</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="images/pet2.jpg" alt="养护指南" class="card-img">
+          <div class="card-content">
+            <h3 class="card-title">科学养护</h3>
+            <p class="card-desc">专业的饮食、健康、行为训练指南，解决养宠过程中的各种问题，让养宠更轻松。</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="images/pet3.jpg" alt="生活美学" class="card-img">
+          <div class="card-content">
+            <h3 class="card-title">生活美学</h3>
+            <p class="card-desc">高端宠物用品推荐，打造人宠和谐的生活空间，提升养宠生活品质。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer>
+    <div class="footer-text">PetElegant © 2025 高端宠物生活品牌 | 用心呵护每一位毛孩子</div>
+  </footer>
+
+  <!-- 回到顶部按钮 -->
+  <div class="back-to-top" id="backToTop">↑</div>
+
+  <!-- 引入jQuery和自定义脚本 -->
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
